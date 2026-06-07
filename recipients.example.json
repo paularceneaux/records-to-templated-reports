@@ -1,0 +1,23 @@
+[
+  {
+    "recipient": "Funder Alpha",
+    "grant_code": "G-100",
+    "start_date": "2026-01-01",
+    "end_date": "2026-03-31",
+    "format": "detailed"
+  },
+  {
+    "recipient": "Funder Beta",
+    "grant_code": "G-200",
+    "start_date": "2026-01-01",
+    "end_date": "2026-03-31",
+    "format": "summary"
+  },
+  {
+    "recipient": "Internal Board",
+    "categories": ["Personnel", "Equipment"],
+    "start_date": "2026-01-01",
+    "end_date": "2026-03-31",
+    "format": "summary"
+  }
+]

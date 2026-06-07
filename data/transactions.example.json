@@ -1,0 +1,8 @@
+[
+  { "date": "2026-01-12", "category": "Personnel",   "grant_code": "G-100", "amount": 4200.00, "doc_id": "D-001" },
+  { "date": "2026-01-20", "category": "Supplies",     "grant_code": "G-100", "amount": 318.45,  "doc_id": "D-002" },
+  { "date": "2026-02-03", "category": "Travel",       "grant_code": "G-100", "amount": 612.10,  "doc_id": "D-003" },
+  { "date": "2026-02-15", "category": "Personnel",    "grant_code": "G-200", "amount": 3800.00, "doc_id": "D-004" },
+  { "date": "2026-02-28", "category": "Equipment",    "grant_code": "G-200", "amount": 1495.00, "doc_id": "D-005" },
+  { "date": "2026-03-09", "category": "Supplies",     "grant_code": "G-200", "amount": 84.99,   "doc_id": "D-999" }
+]
